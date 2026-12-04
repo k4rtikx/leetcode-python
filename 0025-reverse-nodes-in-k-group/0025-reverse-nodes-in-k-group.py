@@ -1,35 +1,47 @@
 class Solution:
     def reverseKGroup(self, head: ListNode | None, k: int) -> ListNode | None:
-        if not head or k <= 1:
+        if head is None or k <= 1:
             return head
 
-        dummy = ListNode(0)
-        dummy.next = head
-        prev_tail = dummy
+        current = head
+        start = head
+        prev_tail = None
 
-        while True:
+        while current:
             # Find the kth node
-            kth = prev_tail
-            for _ in range(k):
-                kth = kth.next
-                if not kth:
-                    return dummy.next
+            reverse_node = current
+            count = 1
 
-            group_start = prev_tail.next
-            next_group = kth.next
+            while count < k and reverse_node:
+                reverse_node = reverse_node.next
+                count += 1
 
-            # Reverse the group
-            prev = next_group
-            current = group_start
+            if reverse_node is None:
+                break
 
-            while current != next_group:
+            # Store the node after this group
+            store = reverse_node.next
+
+            # Reverse the current group
+            prev = None
+
+            while current != store:
                 next_node = current.next
                 current.next = prev
                 prev = current
                 current = next_node
 
             # Connect the reversed group
-            prev_tail.next = kth
-            prev_tail = group_start
+            if prev_tail:
+                prev_tail.next = prev
+            else:
+                head = prev
 
-        return dummy.next
+            start.next = store
+
+            # Move to the next group
+            prev_tail = start
+            start = store
+            current = store
+
+        return head
