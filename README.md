@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/k4rtikx/leetcode-python/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/k4rtikx/leetcode-python/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/k4rtikx/leetcode-python/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/k4rtikx/leetcode-python/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/k4rtikx/leetcode-python/tree/master/0054-spiral-matrix) |
 | [1920-build-array-from-permutation](https://github.com/k4rtikx/leetcode-python/tree/master/1920-build-array-from-permutation) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/k4rtikx/leetcode-python/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3894-traffic-signal-color](https://github.com/k4rtikx/leetcode-python/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/k4rtikx/leetcode-python/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3894-traffic-signal-color](https://github.com/k4rtikx/leetcode-python/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
