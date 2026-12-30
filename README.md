@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/k4rtikx/leetcode-python/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/k4rtikx/leetcode-python/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/k4rtikx/leetcode-python/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/k4rtikx/leetcode-python/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/k4rtikx/leetcode-python/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/k4rtikx/leetcode-python/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/k4rtikx/leetcode-python/tree/master/0268-missing-number) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/k4rtikx/leetcode-python/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/k4rtikx/leetcode-python/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/k4rtikx/leetcode-python/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/k4rtikx/leetcode-python/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/k4rtikx/leetcode-python/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/k4rtikx/leetcode-python/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/k4rtikx/leetcode-python/tree/master/0877-stone-game) |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/k4rtikx/leetcode-python/tree/master/0204-count-primes) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/k4rtikx/leetcode-python/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Heap (Priority Queue)
 |  |
@@ -261,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/k4rtikx/leetcode-python/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/k4rtikx/leetcode-python/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/k4rtikx/leetcode-python/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Treap
@@ -321,4 +325,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/k4rtikx/leetcode-python/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/k4rtikx/leetcode-python/tree/master/0142-linked-list-cycle-ii) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/k4rtikx/leetcode-python/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/k4rtikx/leetcode-python/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/k4rtikx/leetcode-python/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
